@@ -1,0 +1,17 @@
+.essay-citation,
+.essay-citation-return {
+  scroll-margin-block-start: 5rem;
+}
+
+.essay-citation:target {
+  text-decoration: underline;
+}
+
+.essay-citation-return {
+  display: inline-block;
+  margin-inline-start: 0.5rem;
+}
+
+.essay-citation-return:not(:target) {
+  display: none;
+}
