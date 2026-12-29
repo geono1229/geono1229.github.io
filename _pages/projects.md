@@ -65,8 +65,6 @@ nav_order: 2
   }
 </style>
 
-Selected personal projects.
-
 ---
 
 <!--
