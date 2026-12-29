@@ -6,9 +6,9 @@ nav: true
 nav_order: 1
 ---
 
-<p class="small mb-3">
-  <span class="d-inline-block mr-3"><strong>†</strong> Equal contribution</span>
-  <span class="d-inline-block"><strong>*</strong> Corresponding author</span>
+<p class="small mb-3" style="display: flex; flex-wrap: wrap; gap: 0.25rem 1rem">
+  <span><strong>†</strong> Equal contribution</span>
+  <span><strong>*</strong> Corresponding author</span>
 </p>
 
 {% include bib_search.liquid %}
