@@ -109,8 +109,8 @@ nav_order: 4
   }
 </style>
 
-<!-- Entry order: PDF creation date, Korean title, and English title, each on its own line.
-     Dates below come from each PDF's CreationDate metadata, not assignment deadlines.
+<!-- List the date, Korean title, and English title, each on its own line.
+     Use the writing date when known and the PDF creation date otherwise.
      Copy an article to add an entry; update its image, date, essay page link, titles, and language. -->
 <article class="note-preview">
   <img
@@ -123,7 +123,7 @@ nav_order: 4
   >
   <div>
     <h4 class="note-preview__title">
-      <span class="note-preview__meta"><time datetime="2026-10-11" title="PDF creation date">2026 Oct. 11</time></span><br>
+      <span class="note-preview__meta"><time datetime="2025-12-01" title="Date written">2025 Dec. 1</time></span><br>
       <a href="{{ '/notes/still-life/' | relative_url }}" hreflang="ko" lang="ko">
         지아장커의 〈동〉과 〈스틸 라이프〉에 나타난 개인의 역사 기록법
       </a>
