@@ -28,7 +28,8 @@ fail() {
 
 # --- al_rtl -----------------------------------------------------------------
 
-default_site="$(build default)"
+# The example posts are drafts so the public portfolio does not publish them.
+default_site="$(build default --drafts)"
 
 rtl_page="${default_site}/blog/2022/rtl/index.html"
 [ -f "${rtl_page}" ] || fail "RTL demo post was not built"
